@@ -1,0 +1,21 @@
+/* Styles for SkillsComponent */
+:host {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.skill-tag {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  background-color: var(--nude-200);
+  color: var(--nude-800);
+  font-size: 0.875rem;
+  cursor: default;
+  transition: background-color 0.2s ease;
+}
+
+.skill-tag:hover {
+  background-color: var(--nude-300);
+}

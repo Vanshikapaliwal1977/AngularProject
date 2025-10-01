@@ -1,0 +1,26 @@
+<nav class="top-nav" [class.mobile-open]="mobileOpen">
+			<div class="nav-center">
+				<button class="nav-toggle" aria-label="Open menu" (click)="toggleMobile()">☰</button>
+				<div class="nav-left">
+					<a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+					<a class="nav-link" routerLink="/about" routerLinkActive="active">About</a>
+					<a class="nav-link" routerLink="/projects" routerLinkActive="active">Projects</a>
+					<a class="nav-link" routerLink="/contact" routerLinkActive="active">Contact</a>
+				</div>
+			</div>
+
+	<div class="nav-right" aria-hidden="false">
+		<a class="icon" title="GitHub" href="https://github.com/Vanshikapaliwal1977" target="_blank" rel="noopener noreferrer">
+			<!-- GitHub SVG -->
+			<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.88-1.38-3.88-1.38-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.67 1.24 3.32.95.1-.75.4-1.24.73-1.53-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .96-.31 3.15 1.18.92-.26 1.9-.39 2.88-.39s1.96.13 2.88.39c2.19-1.5 3.15-1.18 3.15-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.71 5.4-5.29 5.68.41.36.77 1.08.77 2.18 0 1.57-.01 2.84-.01 3.23 0 .3.2.66.79.55C20.71 21.39 24 17.08 24 12c0-6.27-5.23-11.5-12-11.5z"/></svg>
+		</a>
+		<a class="icon" title="LeetCode" href="https://leetcode.com/u/VanshikaPaliwal" target="_blank" rel="noopener noreferrer">
+			<!-- LeetCode SVG (simple tile) -->
+			<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7v10l10 5 10-5V7L12 2zm1 14h-2v-6h2v6zm-1-8.25l-2-.75V7l2 1.25 2-1.25v.99l-2 .51z"/></svg>
+		</a>
+		<a class="icon" title="LinkedIn" href="https://www.linkedin.com/in/vanshikapaliwal" target="_blank" rel="noopener noreferrer">
+			<!-- LinkedIn SVG -->
+			<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zM8.5 8h3.84v2.16h.05c.54-1 1.87-2.16 3.85-2.16 4.12 0 4.88 2.71 4.88 6.25V24h-4v-7.25c0-1.72 0-3.93-2.4-3.93-2.4 0-2.77 1.87-2.77 3.79V24h-4V8z"/></svg>
+		</a>
+	</div>
+</nav>

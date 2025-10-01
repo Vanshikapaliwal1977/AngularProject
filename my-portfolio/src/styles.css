@@ -1,0 +1,7 @@
+/* Tailwind base + components + utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* You can still add custom global styles below */
+
